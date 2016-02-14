@@ -1,0 +1,1 @@
+# making the matrix M where we have hiddens as rows of the matrix and the observable values as collumns. We need to fill the matrix with the Prob('latent variables' given that we know the observable values)
